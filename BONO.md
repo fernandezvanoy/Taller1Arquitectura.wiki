@@ -13,6 +13,9 @@ La funcionalidad permite a los usuarios **autenticados**:
 
 > Esta funcionalidad mejora la interacción de los usuarios con los productos y brinda información adicional para otros clientes.
 
+<img width="741" height="807" alt="image" src="https://github.com/user-attachments/assets/b5348b48-77f7-4ac6-a0ac-8058713a0456" />
+
+
 ---
 
 ## 2. Modelos
