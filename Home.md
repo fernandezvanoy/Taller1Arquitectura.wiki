@@ -1,6 +1,6 @@
 Welcome to the Taller1Arquitectura wiki!
 
-#Contexto
+## Contexto
 
 Proyecto Integrador 1 Página Web Antojos EAFIT
 
