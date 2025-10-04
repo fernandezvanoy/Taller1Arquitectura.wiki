@@ -12,7 +12,7 @@ Por ejemplo, una vista que eliminaba productos fue reemplazada por una clase que
 
 ### Ejemplo de Implementación
 
-Vista antes y después (ejemplo de `DeleteView`):  
+Vista antes y después:  
 <img width="807" height="514" alt="image" src="https://github.com/user-attachments/assets/61660079-4958-4d79-9ad1-eb99f7daa0cf" />
 
 En `urls.py` simplemente se cambió la ruta:  
