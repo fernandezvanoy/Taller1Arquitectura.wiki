@@ -6,7 +6,7 @@ Antes, el código dependía directamente de la librería **Cloudinary**, lo que 
 
 ---
 
-## Implementación: Se creo el archivo `storage` y se realizaron cambios en `views.py` en la aplicacion `RegistroEmprendedores` y también se hicieron cambios en el archivo `settings`.   
+## Implementación: Se creo el archivo `storage.py` y se realizaron cambios en `views.py` en la aplicacion `RegistroEmprendedores` y también se hicieron cambios en el archivo `settings.py`.   
 
 1. **Creación de la interfaz**  
    - Se creó `ImageStorageInterface`, donde se define el método genérico `upload()`.
