@@ -1,4 +1,3 @@
-# Actividad 2 "Antojos EAFIT"
 
 Al analizar y observar la página web **"Antojos EAFIT"** creada en la materia de Proyecto 1, se pueden mencionar distintos aspectos a mejorar y otros destacables siguiendo los parámetros de calidad vistos en clase.  
 
@@ -21,7 +20,7 @@ La aplicación **cuentas** gestiona el registro y autenticación de usuarios de 
   - Accesibilidad.  
   - Validación de contraseñas.  
   - Manejo de errores.  
-  - Mejorar el `serializer`, ya que actualmente expone la contraseña.  
+  - Mejorar el serializer, ya que actualmente expone la contraseña.  
 
 > Todo esto contribuiría a mejorar la **usabilidad, seguridad y compatibilidad** de la aplicación.
 
